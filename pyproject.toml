@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "antigravity-slim-mcp"
+version = "0.1.0"
+description = "Zero-dependency Python MCP server to trim file slices, directory trees, and logs for Google Antigravity"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "antigravity-slim": {
+      "command": "C:\\v7.2\\python.exe",
+      "args": ["-m", "antigravity_slim_mcp.server"],
+      "env": {
+        "PYTHONPATH": "C:\\github project\\antigravity-slim-mcp\\src"
+      }
+    }
+  }
+}
